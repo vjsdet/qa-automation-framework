@@ -291,7 +291,7 @@ npx playwright install
 
 ## 👤 Author
 
-**Your Name**
+**Vijay L**
 
 ---
 
